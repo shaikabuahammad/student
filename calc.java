@@ -10,25 +10,25 @@ public class SimpleCalculator
 	{
  		return a - b; 
 	}
-    	public static double mul(double a, double b)
+    public static double mul(double a, double b)
  	{
  		return a * b; 
 	}
+	public static double div(double a, double b)
+ 	{
+ 		return a/b; 
+	}
 	
-
-
-    }
-
 public static void main(String[] args) 
 {
    	Scanner scn = new Scanner(System.in);
    	while(true)
 		{
            	System.out.println("Simple Calculator");
-           	System.out.println("1.Add\t2.Sub\t3.Multiply\t4.Close");
+           	System.out.println("1.Add\t2.Sub\t3.Multiply\t4.Div\t5.Close");
            	System.out.print("Enter your choice: ");
            	String choice = scn.next();
-           	if (choice.equals("4"))
+           	if (choice.equals("5"))
 			{
                	System.out.println("Exit!");
                	break;
@@ -42,13 +42,16 @@ public static void main(String[] args)
                    switch (choice) 
 				{
 					case "1":
-					System.out.println("Result: " + add(x, y)); 
+					System.out.println("Result:"+add(x, y)); 
 					break;
 					case "2": 
-					System.out.println("Result: " + sub(x, y)); 
+					System.out.println("Result:"+sub(x, y)); 
 					break;
 					case "3": 
-					System.out.println("Result: " + mul(x, y)); 
+					System.out.println("Result:"+mul(x, y)); 
+					break;
+					case "4": 
+					System.out.println("Result:"+div(x, y)); 
 					break;
 				}
 			}
